@@ -6,7 +6,7 @@
 </defs>
 <rect x="0.5" y="0.5" width="494" height="194" rx="14" fill="url(#bg)" stroke="#30363d"/>
 <text x="25" y="36" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="18" font-weight="700" fill="url(#ac)">Top Languages</text>
-<g clip-path="url(#bar)"><rect x="25.00" y="56" width="155.67" height="12" fill="#DA5B0B"/><rect x="180.67" y="56" width="98.16" height="12" fill="#3776AB"/><rect x="278.83" y="56" width="66.25" height="12" fill="#f1e05a"/><rect x="345.08" y="56" width="43.81" height="12" fill="#00B4AB"/><rect x="388.89" y="56" width="19.46" height="12" fill="#e34c26"/><rect x="408.35" y="56" width="16.10" height="12" fill="#f34b7d"/><rect x="424.45" y="56" width="45.55" height="12" fill="#8b949e"/></g>
+<g clip-path="url(#bar)"><rect x="25.00" y="56" width="155.63" height="12" fill="#DA5B0B"/><rect x="180.63" y="56" width="98.25" height="12" fill="#3776AB"/><rect x="278.88" y="56" width="66.23" height="12" fill="#f1e05a"/><rect x="345.11" y="56" width="43.80" height="12" fill="#00B4AB"/><rect x="388.91" y="56" width="19.45" height="12" fill="#e34c26"/><rect x="408.36" y="56" width="16.10" height="12" fill="#f34b7d"/><rect x="424.46" y="56" width="45.54" height="12" fill="#8b949e"/></g>
 <circle cx="30" cy="96" r="5" fill="#DA5B0B"/>
 <text x="43" y="100" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" fill="#e6edf3">Jupyter Notebook<tspan fill="#8b949e" dx="8">35.0%</tspan></text>
 <circle cx="260" cy="96" r="5" fill="#3776AB"/>
